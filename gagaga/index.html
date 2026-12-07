@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,196 +10,216 @@
 
 <body>
 
-<!-- ================= ヘッダー ================= -->
+    <!-- ================= ヘッダー ================= -->
 
-<header>
+    <header>
 
-    <div class="logo">
-        <h2>久留米市</h2>
-        <p>KURUME CITY</p>
-    </div>
-
-    <nav>
-        <ul>
-            <li><a href="index.html">久留米市について</a></li>
-            <li><a href="nature.html">自然・景観</a></li>
-            <li><a href="gourmet.html">グルメ</a></li>
-            <li><a href="history.html">歴史・文化</a></li>
-            <li><a href="event.html">イベント</a></li>
-        </ul>
-    </nav>
-
-    <a href="access.html" class="contact">アクセス</a>
-
-</header>
-
-<!-- ================= メイン画像 ================= -->
-
-<section class="hero">
-
-    <div class="hero-text">
-
-        <h1>
-            人と緑のふれあうまち<br>
-            久留米
-        </h1>
-
-        <p>
-            豊かな自然と歴史、文化が息づくまち。<br>
-            住みやすく、訪れたくなる久留米市。
-        </p>
-
-        <button id="scroll-trigger" class="button">
-            久留米市について
-        </button>
-
-    </div>
-
-</section>
-
-<!-- ================= 久留米市について ================= -->
-
-<section class="about">
-     <div id="target-destination">
-
-    <h2>久留米市について</h2>
-
-</div>
-
-    <div class="about-box">
-
-        <!-- 左側（お知らせ） -->
-        <aside class="news-side">
-
-            <h3>お知らせ・最新情報</h3>
-
-            <div class="news-list">
-
-                <div class="news-item">
-                    <span class="tag blue">イベント</span>
-                    <p>久留米まつり開催のお知らせ</p>
-                </div>
-
-                <div class="news-item">
-                    <span class="tag green">お知らせ</span>
-                    <p>市役所からのお知らせ</p>
-                </div>
-
-                <div class="news-item">
-                    <span class="tag pink">観光</span>
-                    <p>観光キャンペーン開催</p>
-                </div>
-
-            </div>
-
-        </aside>
-
-        <!-- 右側 -->
-        <div class="about-image">
-            <img src="images/筑後川.jpg" alt="筑後川">
+        <div class="logo">
+            <h2>久留米市</h2>
+            <p>KURUME CITY</p>
         </div>
 
-        <div class="about-text">
+        <nav>
+            <ul>
+                <li><a href="index.html">久留米市について</a></li>
+                <li><a href="nature.html">自然・景観</a></li>
+                <li><a href="gourmet.html">グルメ</a></li>
+                <li><a href="history.html">歴史・文化</a></li>
+                <li><a href="event.html">イベント</a></li>
+            </ul>
+        </nav>
+
+        <a href="access.html" class="contact">アクセス</a>
+
+    </header>
+
+    <!-- ================= メイン画像 ================= -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>
+                人と緑のふれあうまち<br>
+                久留米
+            </h1>
 
             <p>
-                久留米市は福岡県南部に位置し、
-                豊かな自然と歴史に恵まれた都市です。
+                豊かな自然と歴史、文化が息づくまち。<br>
+                住みやすく、訪れたくなる久留米市。
             </p>
 
-            <p>
-                医療・教育・文化など様々な魅力があります。
+            <button id="scroll-trigger" class="button">
+                久留米市について
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= 久留米市について ================= -->
+
+    <section class="about">
+        <div id="target-destination">
+
+            <h2>久留米市について</h2>
+
+        </div>
+
+        <div class="about-box">
+
+            <!-- 左側（お知らせ） -->
+            <aside class="news-side">
+
+                <h3>お知らせ・最新情報</h3>
+
+                <div class="news-list">
+
+                    <div class="news-item">
+                        <span class="tag blue">イベント</span>
+                        <p>久留米まつり開催のお知らせ</p>
+                    </div>
+
+                    <div class="news-item">
+                        <span class="tag green">お知らせ</span>
+                        <p>市役所からのお知らせ</p>
+                    </div>
+
+                    <div class="news-item">
+                        <span class="tag pink">観光</span>
+                        <p>観光キャンペーン開催</p>
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <!-- 右側 -->
+            <div class="about-image">
+                <img src="images/筑後川.jpg" alt="筑後川">
+            </div>
+
+            <div class="about-text">
+
+                <p>
+                    久留米市は福岡県南部に位置し、
+                    豊かな自然と歴史に恵まれた都市です。
+                </p>
+
+                <p>
+                    医療・教育・文化など様々な魅力があります。
+                </p>
+
+                <a href="#" class="button">もっと見る</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="weather">
+    <h2>久留米市の天気情報</h2>
+    <p class="weather-description">久留米市の現在の天気をお知らせします。</p>
+
+    <div class="weather-box">
+        <div class="weather-current">
+            <h3>現在の天気</h3>
+            <p id="weather-icon">☀️</p>
+            <p id="weather-text">読み込み中...</p>
+            <p class="temperature">
+                <span id="temperature">--</span>℃
             </p>
-
-            <a href="#" class="button">もっと見る</a>
-
         </div>
 
+        <div class="weather-details">
+            <p>体感温度：<span id="feels-like">--</span>℃</p>
+            <p>湿度：<span id="humidity">--</span>％</p>
+            <p>風速：<span id="wind-speed">--</span>m/s</p>
+        </div>
     </div>
 
+    <h3 class="forecast-title">3日間の天気予報</h3>
+    <div class="forecast-list" id="forecast-list">
+        読み込み中...
+    </div>
 </section>
 
-<!-- ================= 魅力 ================= -->
+    <!-- ================= 魅力 ================= -->
 
-<section class="feature">
+    <section class="feature">
 
-    <h2>久留米の魅力</h2>
+        <h2>久留米の魅力</h2>
 
-    <div class="cards">
+        <div class="cards">
 
-        <div class="card">
-
-            <div class="card-image">
-                <img class="card-images" src="images/久留米森林つつじ公園.jpg" alt="a">
+            <div class="card">
+                <a href="nature.html">
+                    <div class="card-image">
+                        <img class="card-images" src="images/久留米森林つつじ公園.jpg" alt="自然・景観">
+                    </div>
+                    <h3>自然・景観</h3>
+                    <p>自然豊かな景色が広がります。</p>
+                </a>
             </div>
 
-            <h3>自然・景観</h3>
+            <div class="card">
+                <a href="gourmet.html">
+                    <div class="card-image">
+                        <img src="images/久留米ラーメン.JPG" alt="グルメ">
+                    </div>
+                    <h3>グルメ</h3>
+                    <p>久留米ラーメンなど名物があります。</p>
+                </a>
+            </div>
 
-            <p>自然豊かな景色が広がります。</p>
+            <div class="card">
+                <a href="history.html">
+                    <div class="card-image">
+                        <img src="images/久留米絣.JPG" alt="歴史・文化">
+                    </div>
+                    <h3>歴史・文化</h3>
+                    <p>歴史ある文化財があります。</p>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="event.html">
+                    <div class="card-image">
+                        <img src="images/鬼夜.jpg" alt="イベント">
+                    </div>
+                    <h3>イベント</h3>
+                    <p>年間を通して様々なイベントがあります。</p>
+                </a>
+            </div>
 
         </div>
 
-        <div class="card">
+        <div class="center">
 
-            <div class="card-image">
-                <img class="card-images" src="images/久留米ラーメン.JPG" alt="a">
-            </div>
-
-            <h3>グルメ</h3>
-
-            <p>久留米ラーメンなど名物があります。</p>
+            <a href="#" class="button">
+                魅力をもっと見る
+            </a>
 
         </div>
 
-        <div class="card">
+    </section>
 
-            <div class="card-image">
-                <img class="card-images" src="images/久留米絣.JPG" alt="a">
-            </div>
+    <!-- ================= お知らせ ================= -->
 
-            <h3>歴史・文化</h3>
 
-            <p>歴史ある文化財があります。</p>
+    <!-- ================= フッター ================= -->
 
-        </div>
+    <footer>
 
-        <div class="card">
+        <div class="copy">
 
-            <div class="card-image">
-                <img class="card-images" src="images/鬼夜.jpg" alt="">
-            </div>
-
-            <h3>イベント</h3>
-
-            <p>年間を通して様々なイベントがあります。</p>
+            © Kurume City. All Rights Reserved.
 
         </div>
 
-    </div>
-
-    <div class="center">
-
-        <a href="#" class="button">
-            魅力をもっと見る
-        </a>
-
-    </div>
-
-</section>
-
-<!-- ================= お知らせ ================= -->
-
-
-<!-- ================= フッター ================= -->
-
-<footer>
-
-    <div class="copy">
-
-        © Kurume City. All Rights Reserved.
-
-    </div>
-
-</footer>
-<script src="index.js"></script>
+    </footer>
+    <script src="index.js"></script>
 </body>
+
 </html>
